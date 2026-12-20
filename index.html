@@ -1,0 +1,143 @@
+﻿<!doctype html>
+<html lang="en-IN">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  />
+  <title>Darshan Ayurveda | Botanical rituals</title>
+  <script type="module" crossorigin src="/assets/index-BWX5Zcap.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/catalog-BGPilh_9.js">
+  <link rel="stylesheet" crossorigin href="/assets/catalog-BLVopaSN.css">
+  <link rel="stylesheet" crossorigin href="/assets/index-DZWtVtat.css">
+
+  <body>
+    <header>
+      <button id="menu" aria-label="Menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M2 6h20M2 12h20M2 18h20" />
+        </svg>
+      </button>
+      <a class="brand" href="#"
+        ><svg viewBox="0 0 50 50">
+          <path
+            d="M25 40Q9 25 25 5Q41 25 25 40ZM25 40Q5 37 7 13Q16 16 18 22M25 40Q45 37 43 13Q34 16 32 22M25 40Q7 46 1 25L9 28M25 40Q43 46 49 25L41 28M25 39V20"
+          />
+          <circle cx="25" cy="45" r="1" /></svg
+        ><span>DARSHAN<small>AYURVEDA</small></span></a
+      >
+      <nav>
+        <a href="#categories">Shop ⌄</a
+        ><a href="#shop" data-action="featured">Featured</a
+        ><button data-action="ingredients">Ingredients</button
+        ><a href="#story">Our Story</a>
+      </nav>
+      <div class="tools">
+        <button aria-label="Search" data-action="searchShop">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M18 10a8 8 0 1 1-16 0 8 8 0 1 1 16 0M16 16l6 6" />
+          </svg></button
+        ><button aria-label="Wishlist" data-action="wishlist">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 21 3 12C-3 4 7-1 12 6 17-1 27 4 21 12Z" />
+          </svg></button
+        ><button aria-label="Shopping bag" data-action="bag">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M4 7h16l1 15H3L4 7M8 9V5a4 4 0 0 1 8 0v4" /></svg
+          ><span class="count">0</span>
+        </button>
+      </div>
+    </header>
+    <main>
+      <div id="status" role="status">Loading catalog…</div>
+      <section class="hero">
+        <img
+          src="/assets/hero-D8s7De5-.webp"
+          alt="Darshan Kumkumadi Oil and Sandalwood Cream on stone with jasmine and saffron"
+        />
+        <i class="pet" style="animation-delay: -5s"></i
+        ><i class="pet" style="left: 94%; animation-delay: -9s"></i>
+        <div class="copy">
+          <div class="eyebrow">Rooted in Ayurveda</div>
+          <h1>Ancient wisdom.<br /><em>Modern rituals.</em></h1>
+          <p>
+            Discover botanical oils, herbal blends and everyday essentials
+            inspired by the traditions of Ayurveda.
+          </p>
+          <div class="actions">
+            <a class="cta" href="#shop" data-action="catalog"
+              >Shop collection
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M3 12h18m-7-7 7 7-7 7" /></svg></a
+            ><button class="link" data-action="preview">Explore in 3D</button>
+          </div>
+        </div>
+      </section>
+      <section class="section" id="categories">
+        <div class="row">
+          <h2>Shop by category</h2>
+          <a href="#shop" class="link" data-action="catalog"
+            >View all products</a
+          >
+        </div>
+        <div class="grid" id="tiles"></div>
+      </section>
+      <section class="section" id="shop">
+        <div class="row">
+          <h2 id="heading"></h2>
+          <button class="link" id="reset" data-action="catalog">
+            Show all
+          </button>
+        </div>
+        <form id="filters" aria-label="Filter products">
+          <label
+            >Category<select id="category">
+              <option value="">All categories</option>
+            </select></label
+          >
+          <label
+            >Min price (₹)<input
+              id="min"
+              type="number"
+              min="0"
+              step="0.01"
+              placeholder="0"
+          /></label>
+          <label
+            >Max price (₹)<input
+              id="max"
+              type="number"
+              min="0"
+              step="0.01"
+              placeholder="Any"
+          /></label>
+          <label
+            >Sort by<select id="sort">
+              <option value="">Suggested</option>
+              <option value="new">Newest first</option>
+              <option value="low">Lowest price</option>
+              <option value="high">Highest price</option>
+            </select></label
+          >
+        </form>
+        <p id="matches" role="status" class="muted"></p>
+        <div class="grid" id="cards"></div>
+      </section>
+    </main>
+    <footer id="story">
+      <h2>Our story</h2>
+      <p>
+        Darshan Ayurveda brings familiar Indian botanicals into everyday
+        rituals, from a warm amla oil massage to a quiet evening with rose and
+        sandalwood.
+      </p>
+      <a href="#" class="link">Back to top ↑</a>
+    </footer>
+    <dialog aria-labelledby="title">
+      <div class="row">
+        <h2 id="title"></h2>
+        <button id="close" aria-label="Close">×</button>
+      </div>
+      <div id="panel"></div>
+    </dialog>
+  </body>
+</html>
